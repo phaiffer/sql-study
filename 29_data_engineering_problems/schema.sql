@@ -1,0 +1,1 @@
+-- Use ../../datasets/schema.sql for this module.
